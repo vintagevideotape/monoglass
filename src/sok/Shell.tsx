@@ -16,7 +16,7 @@ const TABS: { label: string; route: Route }[] = [
 export function TopBar({ route, onAdd, onSync, syncing }: { route: Route; onAdd: () => void; onSync: () => void; syncing: boolean }) {
   return (
     <header className="topbar">
-      <a className="brand" href="#overview">MonoGlass</a>
+      <a className="brand" href="#overview">MonoPulp</a>
       <nav className="tabs" aria-label="Разделы">
         {TABS.map((t) => (
           <a key={t.route} className="tab" href={t.route === 'overview' ? '#overview' : `#${t.route}`} aria-current={route === t.route ? 'page' : undefined}>

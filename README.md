@@ -1,4 +1,4 @@
-# MonoGlass
+# MonoPulp
 
 Личный трекер финансов: PWA для iPhone и Mac, дизайн «Сок v2».
 
@@ -42,12 +42,12 @@
 ```
 npm install
 npx wrangler login
-npm run db:migrate        # таблицы в базе monoglass (она уже создана, её ID записан в wrangler.jsonc)
+npm run db:migrate        # таблицы в базе monoglass (имя базы осталось от старого названия; она уже создана, её ID записан в wrangler.jsonc)
 npm run deploy            # сборка и воркер
 npm run setup:key         # случайный ключ шифрования токенов; на экран не выводится
 ```
 
-Затем в панели Cloudflare: Workers & Pages → monoglass → Settings → Domains & Routes → workers.dev → Enable Cloudflare Access.
+Затем в панели Cloudflare: Workers & Pages → monopulp → Settings → Domains & Routes → workers.dev → Enable Cloudflare Access.
 В появившемся окне будут два значения — их кладём секретами:
 
 ```

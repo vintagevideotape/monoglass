@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "monoglass",
+  "name": "monopulp",
   "main": "worker/index.ts",
   "compatibility_date": "2026-11-01",
   // Один воркер отдаёт и приложение, и API: один адрес, один вход.
