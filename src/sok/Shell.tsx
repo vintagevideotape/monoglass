@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 import { Icon, World } from './ui'
 import type { WorldKind } from './ui'
 
-export type Route = 'overview' | 'balance' | 'accounts' | 'sources' | 'envelopes' | 'payments' | 'invest' | 'goals' | 'settings'
+export type Route = 'overview' | 'balance' | 'accounts' | 'sources' | 'envelopes' | 'payments' | 'invest' | 'goals' | 'settings' | 'data'
 
 const TABS: { label: string; route: Route }[] = [
   { label: 'Обзор', route: 'overview' },

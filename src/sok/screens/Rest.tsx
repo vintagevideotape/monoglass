@@ -242,12 +242,12 @@ export function Settings({ lastSync, onSync }: { lastSync: number; onSync: () =>
               {row('Конверты', '5 · 84%', undefined, '#envelopes-setup')}
               {row('Регулярные платежи', '5', undefined, '#payments')}
               {row('Профили', 'ты + место для второго')}
-              {row('Токен Monobank', 'сохранён · заменить')}
+              {row('Monobank, наличные, перенос таблицы', 'данные', undefined, '#data')}
               <div className="muted light" style={{ marginTop: 12, display: 'flex', alignItems: 'center', gap: 6, fontSize: 12 }}>
                 <Icon name="lock" size={12} />данные только в твоём Cloudflare · вход через Access
               </div>
             </div>
-            <Cta label="Синхронизировать сейчас" ink="var(--ink-settings)" onClick={onSync} round={<button type="button" className="round big white" aria-label="Заменить токен Monobank" style={{ color: 'var(--ink-settings)' }}><Icon name="key" size={20} /></button>} />
+            <Cta label="Синхронизировать сейчас" ink="var(--ink-settings)" onClick={onSync} round={<a className="round big white" href="#data" aria-label="Токен Monobank" style={{ color: 'var(--ink-settings)' }}><Icon name="key" size={20} /></a>} />
           </>
         }
       />
