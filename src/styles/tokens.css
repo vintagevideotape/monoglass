@@ -1,38 +1,64 @@
-/* Токены дизайн-системы «Лавовая лампа», v0. Источник: claude/monoglass-design-system.md в проекте. */
+/* Токены дизайн-системы «Сок v2». Источник: claude/monoglass-design-sok.md в проекте.
+   Основа одна и тёмная; цвет живёт только в мирах карточек. */
 :root {
-  --bg: #0a0a0b;
+  /* основа */
+  --bg: #09090c;
+  --haze: rgba(104, 56, 255, 0.5);
   --text: #ffffff;
-  --text-muted: #c9cbcf;
-  --accent: #ff4a1c;
-  --on-accent: #0a0a0b;
+  --text-2: #d6d4dc;
+  --text-3: #a7a5b0;
+  --text-4: #8e8c94;
+  --line: rgba(255, 255, 255, 0.07);
+  --dots: rgba(255, 255, 255, 0.08);
 
-  --glass-fill: rgba(14, 14, 16, 0.5);
-  --glass-fill-flat: rgba(14, 14, 16, 0.84);
-  --glass-border: rgba(255, 255, 255, 0.14);
-  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.22);
-  --glass-blur: 18px;
-  --divider: rgba(255, 255, 255, 0.16);
-  --outline: rgba(255, 255, 255, 0.4);
+  /* действие */
+  --white: #ffffff;
+  --blue: #3d5bff;
 
-  --font-display: 'Unbounded', system-ui, sans-serif;
-  --font-text: 'Golos Text', system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  /* стекло */
+  --glass: rgba(255, 255, 255, 0.08);
+  --glass-strong: rgba(255, 255, 255, 0.14);
+  --glass-edge: inset 0 1px 0 rgba(255, 255, 255, 0.25), inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+  --glass-edge-strong: inset 0 1px 0 rgba(255, 255, 255, 0.4), inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+  --panel: rgba(255, 255, 255, 0.05);
+  --panel-edge: inset 0 1px 0 rgba(255, 255, 255, 0.16), inset 0 0 0 1px rgba(255, 255, 255, 0.07);
+  --rim: inset 0 1px 0 rgba(255, 255, 255, 0.7), inset 0 0 0 1.5px rgba(255, 255, 255, 0.2),
+    inset 0 0 40px rgba(255, 255, 255, 0.18);
 
-  --radius-panel: 20px;
-  --gap: 10px;
-  --pad-page: 20px;
-  --pad-panel: 16px;
+  /* конверты */
+  --env-needs: #5873ff;
+  --env-fun: #ff5a8a;
+  --env-fix: #b9b7be;
+  --env-cushion: #2fd4c0;
+  --env-goals: #ff8a4a;
 
-  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
-  --lava-amp: 1;
-}
+  /* тёмные цвета текста на белом внутри миров */
+  --ink-balance: #1a0614;
+  --ink-accounts: #121115;
+  --ink-sources: #17161b;
+  --ink-envelopes: #10183f;
+  --ink-payments: #10183f;
+  --ink-invest: #06291f;
+  --ink-goals: #3a1020;
+  --ink-settings: #17161b;
 
-@media (min-width: 960px) {
-  :root {
-    --glass-blur: 24px;
-    --gap: 12px;
-    --pad-page: 24px;
-    --pad-panel: 20px;
-    --lava-amp: 2;
-  }
+  /* шрифты */
+  --font: 'Jost', system-ui, sans-serif;
+  --font-dot: 'Doto', ui-monospace, monospace;
+
+  /* размеры */
+  --card-w: 300px;
+  --card-h: 500px;
+  --r-card: 38px;
+  --r-world: 44px;
+  --r-panel: 36px;
+  --r-plaque: 22px;
+  --h-control: 44px;
+  --h-cta: 56px;
+
+  /* движение */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --t-fast: 250ms;
+  --t-med: 450ms;
+  --grain-opacity: 0.22;
 }
